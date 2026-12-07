@@ -1,0 +1,39 @@
+# Python bytecode, test caches, and coverage output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files and secrets (keep the safe template)
+.env
+.env.*
+!.env.example
+
+# Generated evidence, metadata, audit logs, and outgoing demo files
+storage/evidence/**
+!storage/evidence/.gitkeep
+storage/metadata/**
+!storage/metadata/.gitkeep
+logs/**
+!logs/.gitkeep
+outgoing/**
+!outgoing/.gitkeep
+
+# Frontend dependencies and production build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
